@@ -992,7 +992,7 @@
         code: 'GM',
         category: 'Maps & Navigation',
         name: 'Google Map Explorer',
-        url: 'https://minanations.github.io/GoogmapEx/',
+        url: 'https://googlymapexplorer.ai.studio/',
         description: 'Explore maps and geographic views in Google Map Explorer. Clicking Launch zooms into black and opens the project link.',
         theme: 'orange'
       }
